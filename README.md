@@ -1,5 +1,8 @@
 ## 🛡️ TryHackMe Free Rooms Checklist
 
+If this checklist is helpful for your TryHackMe learning journey, please **star ⭐** the repository to show your support!  
+Feel free to **fork** it, make your own version, and if you'd like to contribute (add new rooms, fix links, or improve the list), submit a pull request — contributions are welcome! 🚀
+
 | #   | Room Name                          | Link                                              |
 |-----|------------------------------------|---------------------------------------------------|
 | 1   | Linux Modules                      | https://tryhackme.com/room/linuxmodules           |
