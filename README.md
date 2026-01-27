@@ -1,5 +1,7 @@
 ## 🛡️ TryHackMe Free Rooms Checklist
 
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https://github.com/yourusername/tryhackme-free-rooms&countColor=%23263759)
+
 If this checklist is helpful for your TryHackMe learning journey, please **star ⭐** the repository to show your support!  
 Feel free to **fork** it, make your own version, and if you'd like to contribute (add new rooms, fix links, or improve the list), submit a pull request — contributions are welcome! 🚀
 
@@ -208,4 +210,4 @@ Feel free to **fork** it, make your own version, and if you'd like to contribute
 
 
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https://github.com/yourusername/tryhackme-free-rooms&countColor=%23263759)
+
